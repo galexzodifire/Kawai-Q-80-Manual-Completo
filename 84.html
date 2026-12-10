@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 84</title>
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .legend-grid {
+    display: grid;
+    grid-template-columns: auto auto 16px auto;
+    column-gap: 6px;
+    align-items: center;
+    justify-content: start;
+    /* submenú: alineado con la columna de texto de 490 px (centrada en el marco) y sangrado 30 px más */
+    margin-left: calc((100% - 490px) / 2 + 30px);
+  }
+  .legend-grid > b { grid-column: 1; }
+  .legend-grid > .t { grid-column: 2; }
+  .legend-grid > .brace-wrap {
+  grid-column: 3;
+  grid-row: 2 / 5;
+  align-self: stretch;
+  width: 14px;
+  margin: 0.45em 0;   /* acorta la llave arriba y abajo */
+}
+.legend-grid > .brace-wrap svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+  .legend-grid > .label {
+    grid-column: 4;
+    grid-row: 2 / 5;
+    align-self: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="83.html">⬅️</a>
+    <a href="85.html">➡️</a>
+  </div>
+
+  <div class="marco">
+    <p class="note">
+  <em>NOTA: Si intentas grabar en una posición de la pista que esté dentro de un motif,
+  la pantalla responde con el mensaje "Motif Exist" y cancela la operación. Primero debes
+  abrir el motif antes de grabar (consulta la sección Motif/Stage 3 para más detalles).</em>
+  </p>
+
+  <center>
+  <div class="img-frame">
+  <img src="imagenes/84.svg" alt="84.svg" style="width: 50%; height: auto;">
+  </div>
+  </center>
+
+  <h2 class="section" style="font-size: 20px;"><span style="font-family: Arial, Helvetica, sans-serif;">Lectura de la pantalla Step Record</span></h2><hr style="border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(0, 0, 0) currentcolor currentcolor; border-image: none; height: 0px; background-color: transparent;">
+
+  <p>
+  Cuando presionas [Play] e inicias la grabación Step, la pantalla muestra varios campos
+  de información importantes:
+  </p>
+
+  <center>
+  <div class="img-frame">
+  <img src="imagenes/84b.svg" alt="84b.svg" style="width: 50%; height: auto;">
+  </div>
+  </center>
+
+<div class="legend-grid">
+  <b style="grid-row:1">1)</b><span class="t" style="grid-row:1">Número de pista de grabación (Record Track Number)</span>
+  <b style="grid-row:2">2)</b><span class="t" style="grid-row:2">Número de compás (Measure Number)</span>
+  <b style="grid-row:3">3)</b><span class="t" style="grid-row:3">Número de tiempo (Beat Number)</span>
+  <b style="grid-row:4">4)</b><span class="t" style="grid-row:4">Valor de pulso de reloj (Clock Pulse Value)</span>
+  <b style="grid-row:5">5)</b><span class="t" style="grid-row:5">Velocity</span>
+  <b style="grid-row:6">6)</b><span class="t" style="grid-row:6">Gate Time</span>
+  <b style="grid-row:7">7)</b><span class="t" style="grid-row:7">Número de nota (Note Number)</span>
+
+  <div class="brace-wrap">
+    <svg viewBox="0 0 14 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M2 1 Q7 1 7 12 L7 38 Q7 50 13 50 Q7 50 7 62 L7 88 Q7 99 2 99" fill="none" stroke="#000" stroke-width="1.6" vector-effect="non-scaling-stroke"></path>
+    </svg>
+  </div>
+  <div class="label">Indicador de posición<br>(Location Indicator)</div>
+</div>
+
+  <p>
+  Antes de entrar en la grabación Step, veremos algunos aspectos básicos.
+  </p>
+
+  <p><strong>En la grabación step-time, hay cuatro elementos básicos que debes tener en cuenta.</strong></p>
+
+  <p><strong>El primero es el Pitch.</strong></p>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="83.html">⬅️</a>
+    <div class="pagenum">84</div>
+    <a class="next" href="85.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+
+
+
+
+
+</body></html>

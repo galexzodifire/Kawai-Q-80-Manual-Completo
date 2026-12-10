@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 39</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  /* Lista principal: numerada (1 a 8) por el navegador */
+  .marco ol.lista-pasos {
+    list-style: decimal outside;
+    padding-left: 1.8em;
+  }
+  .marco ol.lista-pasos > li {
+    list-style-type: decimal;
+  }
+  .marco ol.lista-pasos > li::before {
+    content: none !important;
+  }
+  /* Sublista del punto 4: con viñetas */
+  .marco ol.lista-pasos ul {
+    list-style: disc outside;
+    padding-left: 1.6em;
+  }
+  .marco ol.lista-pasos ul > li {
+    list-style-type: disc;
+  }
+  .marco ol.lista-pasos ul > li::before {
+    content: none !important;
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="38.html">⬅️</a>
+    <a href="41.html">➡️</a>
+  </div>
+
+  <div class="marco">
+  <p>
+  Este ajuste debe usarse solo si quieres escuchar una parte que está siendo tocada pero no grabada.
+  Por ejemplo, cuando transmites dos canales MIDI desde un teclado dividido: la mitad superior dispara
+  un sonido de piano y la mitad inferior un sonido de bajo, y quieres tocar ambos pero grabar solo el piano.
+  Si ajustas Echo en <strong>REC</strong>, escucharás solo el canal que estás grabando (piano), pero si lo ajustas
+  en <strong>THRU</strong>, escucharás ambos.
+  </p><p>
+    <div class="section-title" style="font-size: 18.7px; font-family: Arial, Helvetica, sans-serif;"><b>Transmitir mensajes desde tu controlador</b></div>
+  <hr>
+
+  <ol class="lista-pasos">
+  <li>Ajusta cada módulo de sonido de tu configuración a un canal diferente comenzando por el canal 1.
+  Si tienes módulos multitimbrales, ajusta cada Single Patch del Multi Patch a un canal distinto.</li>
+
+  <li>Ajusta tu controlador para transmitir en el canal 1.</li>
+
+  <li>Ajusta la función Echo en <strong>REC</strong> si el módulo que responde al canal 1
+  <strong>NO ES EL CONTROLADOR MISMO</strong>.</li>
+
+  <li>Toca el controlador y el módulo ajustado para recibir canal 1 responderá.
+  Si usas un módulo multitimbral, responderá el Single Patch asignado al canal 1.
+  Si no responde:
+  <ul class="bullets">
+  <li>Revisa tus conexiones</li>
+  <li>Cambia el cable MIDI</li>
+  <li>Ajusta Echo en <strong>REC</strong></li>
+  </ul>
+  </li>
+
+  <li>Ajusta el controlador para transmitir en el canal 2 y toca.
+  El módulo asignado al canal 2 (o el Single Patch correspondiente) responderá.</li>
+
+  <li>Continúa seleccionando diferentes canales de transmisión en tu controlador,
+  verificando cada módulo de sonido o Single Patch correspondiente.</li>
+
+  <li>Usa pitch bend, mod wheel, aftertouch, pedal de sustain o pedal de volumen
+  para transmitir estos comandos a los módulos.
+  Compara cómo responden con la tabla que hiciste a partir de los Implementation Charts
+  y actualiza tu tabla si es necesario.</li><li>Selecciona programas en tu controlador para transmitir comandos de cambio de programa MIDI a los módulos de sonido.
+  ¿Cómo responden? Verás que los distintos fabricantes de módulos de sonido usan diferentes esquemas de numeración para los patches de sus máquinas.
+  Consulta la tabla de cambios de programa en el Apéndice F para una comparación entre cuatro de los fabricantes principales.</li>
+  </ol>
+  <p>
+  Cuando hayas probado completamente tu configuración de estudio, estarás listo para usar el Q‑80.
+  </p>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="38.html">⬅️</a>
+    <div class="pagenum">39</div>
+    <a class="next" href="41.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+
+
+</body></html>
