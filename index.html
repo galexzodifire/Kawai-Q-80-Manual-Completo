@@ -41,9 +41,8 @@
   /* barra inferior */
   .tapa .barra-inf { left: calc(146 * var(--u)); top: calc(2389 * var(--u)); width: calc(1643 * var(--u)); height: calc(18 * var(--u)); background: #000; }
 
-  /* flecha a la página siguiente */
-  .tapa .sig { position: absolute; right: 0.35in; bottom: 0.2in; font-size: 0.3in; line-height: 1; }
-  @media print { .tapa .sig { visibility: hidden; } }
+  /* enlace flotante a la página siguiente: lo coloca estilos.css (.nav-top); aquí solo va a la derecha */
+  .tapa .nav-top a { margin-left: auto; }
 </style>
 </head>
 <body>
@@ -61,7 +60,7 @@
         <text x="157" y="922"  font-size="35"  textLength="610"  lengthAdjust="spacingAndGlyphs">Incluye el manual anexo del Q-80EX</text>
         <text x="157" y="1051" font-size="103" textLength="1060" lengthAdjust="spacingAndGlyphs">MANUAL DEL USUARIO</text>
       </g>
-      <g fill="#000" font-family="'Times New Roman',Times,'Liberation Serif',serif" font-size="34.5">
+ <g fill="#000" font-family="'Times New Roman',Times,'Liberation Serif',serif" font-size="34.5">
         <text x="434" y="2308" textLength="1073" lengthAdjust="spacingAndGlyphs">ESCRITO POR DAN WALKER • PREPARADO POR ALEXANDER PUBLISHING</text>
         <text x="560" y="2343" textLength="821"  lengthAdjust="spacingAndGlyphs">PUBLICADO POR KAWAI AMERICA CORPORATION ©1989</text>
         <text x="400" y="2378" textLength="1165" lengthAdjust="spacingAndGlyphs">TRADUCCIÓN AL CASTELLANO Y ADAPTACIÓN GRÁFICA: GALEX ZODIFIRE.</text>
@@ -75,7 +74,9 @@
     <div class="abs barra-inf"></div>
   </div>
 
-  <a class="sig" href="a01.html" title="Siguiente">➡️</a>
+  <div class="nav-top">
+    <a href="a01.html" title="Siguiente">➡️</a>
+  </div>
 </div>
 
 </body>
