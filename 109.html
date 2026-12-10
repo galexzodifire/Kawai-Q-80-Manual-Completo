@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 109</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .marco {
+    justify-content: flex-start;
+  }
+  .marco .chapter-title {
+    margin-top: 2in;
+    margin-bottom: 0.22in;
+    margin-left: 0.45in;
+    margin-right: 0.45in;
+    border-top: 4px solid #000;
+    border-bottom: 2px solid #000;
+    padding: 0.08in 0;
+    text-align: center;
+  }
+  .marco .banner .chapter-title {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .marco .chapter-title h1,
+  .marco .chapter-title h1 u,
+  .marco .chapter-title u {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-titulos);
+    font-size: 20pt;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+  }
+  .marco p,
+  .marco ul,
+  .marco ol,
+  .marco .step,
+  .marco .footnote,
+  .marco .narrow-box,
+  .marco .narrow-list,
+  .marco .section-title,
+  .marco h2,
+  .marco hr,
+  .marco .zoom-link {
+    margin-left: 0.45in;
+    margin-right: 0.45in;
+  }
+  .marco .narrow-box p,
+  .marco .narrow-box ul,
+  .marco .narrow-box ol,
+  .marco .narrow-box .step,
+  .marco .narrow-box hr,
+  .marco .narrow-box .chapter-title,
+  .marco .narrow-list p {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .marco .chapter-title + p::first-letter,
+  .marco .chapter + p::first-letter,
+  .marco .banner + p::first-letter,
+  .marco .narrow-box .chapter-title + p::first-letter {
+    float: left;
+    font-family: var(--fuente);
+    font-size: 28pt;
+    line-height: 0.85;
+    padding-right: 0.06in;
+    padding-top: 0.03in;
+    font-weight: normal;
+  }
+
+  .marco .chapter {
+    margin-top: 2in;
+    margin-bottom: 0.22in;
+  }
+  .marco .chapter .chapter-title {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* Letra capital de 2 líneas: la segunda línea queda a la derecha de la L */
+  .marco .chapter + p .dropcap {
+    float: none;
+    font: inherit;
+    line-height: inherit;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+  }
+  .marco .chapter + p::first-letter {
+    -webkit-initial-letter: 2;
+    initial-letter: 2;
+    float: none;
+    font-family: var(--fuente);
+    font-weight: normal;
+    line-height: inherit;
+    padding: 0 0.06in 0 0;
+    margin: 0;
+  }
+  /* Navegadores sin initial-letter: capital flotante aproximada */
+  @supports not (initial-letter: 2) {
+    .marco .chapter + p::first-letter {
+      float: left;
+      font-size: 2.8em;
+      line-height: 0.8;
+      padding-top: 0.04em;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="108.html">⬅️</a>
+    <a href="110.html">➡️</a>
+  </div>
+
+  <div class="marco">
+    <div class="chapter">
+  <div class="rule-thick"></div>
+  <div class="chapter-title"><h1>Motivos</h1></div>
+  <div class="rule-thin"></div>
+  </div>
+
+  <p>
+  <span class="dropcap">L</span>os motivos (<em>Motifs</em>, en el aparato) son áreas de
+  grabación como las pistas, pero se diferencian de ellas en varios aspectos:
+  </p>
+
+  <ul class="bullets">
+  <li>Cada canción (<em>Song</em>, en el aparato) contiene 100 motivos (hay 32 pistas).</li>
+  <li>Los motivos pueden tener hasta 99 compases de largo (las pistas, hasta 999 compases).</li>
+  <li>Al igual que las pistas, los motivos son espacios de almacenamiento vacíos hasta que se graban datos en ellos.</li>
+  <li>Un motivo que contiene datos grabados debe insertarse en una pista para poder oírse como parte de una canción.</li>
+  <li>Un motivo puede usarse (insertarse en una pista o en varias) tantas veces como quieras.</li>
+  <li>Una pista puede contener tanto datos de pista (datos grabados directamente en la pista) como datos de motivo, pero no simultáneamente. Pueden existir uno junto al otro.</li>
+  <li>Como los motivos no incluyen sus propios números de canal MIDI, los datos del motivo salen por el mismo canal que los demás datos de la pista.</li>
+  <li>Mientras grabas un motivo, puedes hacer overdub sobre datos existentes sin borrarlos. Los datos nuevos simplemente se añaden a los antiguos.</li>
+  </ul>
+
+  <p>
+  La diferencia más significativa entre los motivos y las pistas es que usar los datos de un
+  motivo una y otra vez no requiere más memoria que la que costó grabarlos en un principio.
+  Al principio, grabar datos en un motivo ocupa tanta memoria como en cualquier pista, pero
+  oír esos datos repetidos varias veces en una canción requiere
+  <em>ninguna memoria adicional</em>.
+  </p>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="108.html">⬅️</a>
+    <div class="pagenum">109</div>
+    <a class="next" href="110.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 154</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .marco table.fn { width:60%; margin:10px auto; border-collapse:collapse; font-family:Arial, Helvetica, sans-serif; font-size:0.9em; line-height:1.3; }
+  .marco table.fn th, .marco table.fn td { border:1px solid #000; padding:2px 8px; text-align:center; font-weight:normal; }
+  .marco table.fn td[rowspan] { vertical-align:middle; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="153.html">⬅️</a>
+    <a href="155.html">➡️</a>
+  </div>
+
+  <div class="marco">
+    <h1><span style="font-weight: normal;"><span style="font-size: 14.7px;"><center>Tabla --- Comandos de función</center></span></span></h1>
+
+
+  <table class="fn">
+  <tbody><tr><th>Número</th><th>Mensaje</th><th>Valor</th></tr>
+  <tr><td>122</td><td>LOCAL CONTROL</td><td>000 ó 127</td></tr>
+  <tr><td>124</td><td>OMNI OFF</td><td rowspan="4">solo 000</td></tr>
+  <tr><td>125</td><td>OMNI ON</td></tr>
+  <tr><td>126</td><td>MONO MODE ON</td></tr>
+  <tr><td>127</td><td>MONO MODE OFF</td></tr>
+  </tbody></table>
+
+  <p>La palabra <em>Mode</em> en MIDI se refiere al modo de transmisión o de recepción de un dispositivo MIDI. Hay un modo de transmisión (Local On/Off) y cuatro modos de recepción.</p>
+
+  <p>El modo de transmisión es:</p>
+
+  <ul class="bullets">
+  <li>Local On/Off - Este modo es pertinente cuando tu controlador es también un módulo de sonido (como cualquier teclado MIDI normal que puede producir sus propios sonidos). Cuando Local está ON, el teclado dispara los sonidos internos del controlador. Cuando Local está OFF, los sonidos internos no responden al teclado (desconectando así, en la práctica, el teclado de los sonidos internos). Esto es útil cuando controlas un módulo de sonido externo con el teclado y el Q-80 está reproduciendo al mismo tiempo los sonidos internos del controlador.</li>
+  </ul>
+
+  <p>Los modos de recepción son:</p>
+
+  <ul class="bullets">
+  <li>Omni OFF - El módulo de sonido recibe mensajes solo en su canal o canales MIDI asignados. Puedes asignar el canal en el que el módulo de sonido recibe mensajes. Cuando el modo Omni está OFF, ignora los mensajes de todos los demás canales.</li>
+  <li>Omni ON - El módulo de sonido recibe <em>todos los mensajes en todos los canales</em>. En un estudio MIDI, los módulos de sonido deberían estar siempre en Omni OFF. Si un módulo de sonido estuviera en Omni ON, intentaría reproducir todos los datos de todas las pistas de tu Q-80.</li>
+  </ul>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="153.html">⬅️</a>
+    <div class="pagenum">154</div>
+    <a class="next" href="155.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+
+
+</body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 199</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="198.html">⬅️</a>
+    <a href="200.html">➡️</a>
+  </div>
+
+  <div class="marco tabla-chart">
+    <h1>Apéndice B / Tabla de implementación MIDI</h1><hr><table class="chart"><tr><th>Función ...</th><th>Transmitido</th><th>Reconocido</th><th>Observaciones</th></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:60px"><div class="gl">Basic<br>Channel</div><div class="sl"><div class="ln">Por defecto</div><div class="ln">Cambiado</div></div></div></td><td class="tc" style="width:19%"><div class="ln">1—16</div><div class="ln">1—16</div></td><td class="tc" style="width:19%"><div class="ln">1—16</div><div class="ln">1—16</div></td><td class="rm">Memorizado</td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:90px"><div class="gl">Mode</div><div class="sl"><div class="ln">Por defecto</div><div class="ln">Mensajes</div><div class="ln">Alterado</div></div></div></td><td class="tc" style="width:19%"><div class="ln"></div><div class="ln">OMNI ON/OFF·POLY·MONO</div><div class="ln">*****</div></td><td class="tc" style="width:19%"><div class="ln">×</div><div class="ln">×</div><div class="ln"></div></td><td class="rm" style="padding-top:28px !important">Creado mediante<br>Event Edit<sup>(1)</sup></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:60px"><div class="gl">Note<br>Number</div><div class="sl"><div class="ln"></div><div class="ln">: Voz real</div></div></div></td><td class="tc" style="width:19%"><div class="ln">0—127</div><div class="ln">*****</div></td><td class="tc" style="width:19%"><div class="ln">0—127</div><div class="ln">0—127</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:60px"><div class="gl">Velocity</div><div class="sl"><div class="ln">Note ON</div><div class="ln">Note OFF</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">×9n V = 0</div></td><td class="tc" style="width:19%"><div class="ln">○*</div><div class="ln">×</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:60px"><div class="gl">After<br>Touch</div><div class="sl"><div class="ln">Por tecla</div><div class="ln">Por canal</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">○</div></td><td class="tc" style="width:19%"><div class="ln">×</div><div class="ln">○*</div></td><td class="rm">Solo ECHO</td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:30px"><div class="gl">Pitch Bender</div><div class="sl"></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div></td><td class="tc" style="width:19%"><div class="ln">○*</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:235px"><div class="gl">Control<br>Change</div><div class="sl"><div class="ln">0 ~ 63</div><div class="ln">64 ~ 121</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">○</div></td><td class="tc" style="width:19%"><div class="ln">○*</div><div class="ln">○*</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:100px"><div class="gl">Prog<br>Change</div><div class="sl"><div class="ln"></div><div class="ln">: Nº real</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">*****</div></td><td class="tc" style="width:19%"><div class="ln">○*</div><div class="ln">0—127</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:30px"><div class="gl">System Exclusive</div><div class="sl"></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div></td><td class="tc" style="width:19%"><div class="ln">○*</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:90px"><div class="gl">System<br>Common</div><div class="sl"><div class="ln">: Song Pos</div><div class="ln">: Song Sel</div><div class="ln">: Tune</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">○</div><div class="ln">×</div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">○</div><div class="ln">×</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:60px"><div class="gl">System<br>Real Time</div><div class="sl"><div class="ln">: Clock</div><div class="ln">: Commands</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">○</div></td><td class="tc" style="width:19%"><div class="ln">○**</div><div class="ln">○**</div></td><td class="rm"></td></tr><tr class="g"><td style="width:41%"><div class="fl" style="min-height:120px"><div class="gl">Aux<br>Messages</div><div class="sl"><div class="ln">: Local ON/OFF</div><div class="ln">: All Notes OFF</div><div class="ln">: Active Sense</div><div class="ln">: Reset</div></div></div></td><td class="tc" style="width:19%"><div class="ln">○</div><div class="ln">×</div><div class="ln">×</div><div class="ln">×</div></td><td class="tc" style="width:19%"><div class="ln">×</div><div class="ln">○ (123~127)</div><div class="ln">×</div><div class="ln">×</div></td><td class="rm">Creado mediante Event Edit<sup>(1)</sup></td></tr><tr class="g"><td><div class="fl" style="min-height:130px"><div class="gl" style="align-items:flex-start;padding-top:8px">Notas</div></div></td><td colspan="2" style="padding:8px 14px !important;line-height:1.6">*&nbsp; : Se puede ajustar a ○ o × (se memoriza).<br>**&nbsp;: Se reconoce solo cuando el reloj está ajustado a MIDI</td><td></td></tr></table><div class="legend2"><div>Modo 1 : OMNI ON, POLY &nbsp;&nbsp; Modo 2 : OMNI ON, MONO<br>Modo 3 : OMNI OFF, POLY &nbsp; Modo 4 : OMNI OFF, MONO</div><div>○ : Sí<br>× : No</div></div>
+  <div class="footnote"><sup>(1)</sup> Texto literal del manual: «created by even edit» / «Created by even edit». «even» parece una errata de «event» (en la página 198 el manual dice «Created by only event edit»); se ha corregido a Event Edit.
+</div>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="198.html">⬅️</a>
+    <div class="pagenum">199</div>
+    <a class="next" href="200.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+</body>
+</html>

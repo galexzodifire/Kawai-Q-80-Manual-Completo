@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página 163</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  .marco {
+    justify-content: flex-start;
+  }
+  .marco .chapter-title {
+    margin-top: 2in;
+    margin-bottom: 0.22in;
+    margin-left: 0.45in;
+    margin-right: 0.45in;
+    border-top: 4px solid #000;
+    border-bottom: 2px solid #000;
+    padding: 0.08in 0;
+    text-align: center;
+  }
+  .marco .banner .chapter-title {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .marco .chapter-title h1,
+  .marco .chapter-title h1 u,
+  .marco .chapter-title u {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-titulos);
+    font-size: 20pt;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+  }
+  .marco p,
+  .marco ul,
+  .marco ol,
+  .marco .step,
+  .marco .footnote,
+  .marco .narrow-box,
+  .marco .narrow-list,
+  .marco .section-title,
+  .marco h2,
+  .marco hr,
+  .marco .zoom-link {
+    margin-left: 0.45in;
+    margin-right: 0.45in;
+  }
+  .marco .narrow-box p,
+  .marco .narrow-box ul,
+  .marco .narrow-box ol,
+  .marco .narrow-box .step,
+  .marco .narrow-box hr,
+  .marco .narrow-box .chapter-title,
+  .marco .narrow-list p {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .marco .chapter-title + p::first-letter,
+  .marco .chapter + p::first-letter,
+  .marco .banner + p::first-letter,
+  .marco .narrow-box .chapter-title + p::first-letter {
+    float: left;
+    font-family: var(--fuente);
+    font-size: 28pt;
+    line-height: 0.85;
+    padding-right: 0.06in;
+    padding-top: 0.03in;
+    font-weight: normal;
+  }
+
+  .marco .banner {
+    margin-top: 2in;
+    margin-bottom: 0.22in;
+    margin-left: 0.45in;
+    margin-right: 0.45in;
+  }
+
+
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="162.html">⬅️</a>
+    <a href="164.html">➡️</a>
+  </div>
+
+  <div class="marco">
+    <div class="banner"><div class="chapter-title"><h1>Funciones adicionales</h1></div></div>
+
+  <p><span class="dropcap">E</span>n esta sección se incluyen funciones que se encuentran en diversos menús y que son, más o menos, accesorios añadidos a las funciones fundamentales ya explicadas.</p>
+
+  <h1 class="subhead-thin" style="clear:both"><span style="font-size: 20px;">Filtrado de mensajes MIDI</span></h1>
+  <hr>
+
+  <p>La función <em>Record Data</em> te permite filtrar de forma selectiva tipos específicos de datos MIDI entrantes para ahorrar espacio de memoria.</p>
+
+  <p>Muchos teclados controladores transmiten mensajes de control, como la presión y la velocity, automáticamente cada vez que tocas las teclas. Si el sonido (patch) que estás disparando responde a esos comandos, es una condición deseada, pero muchos patches están programados <em>para no responder a los comandos de control táctil</em>. Si el patch no puede responder, el comando de control se desperdicia en la práctica. Esto no es un problema cuando solo estás tocando los instrumentos, pero cuando grabas datos MIDI en un secuenciador se gasta mucho espacio de memoria innecesariamente.</p>
+
+  <p>Para ahorrar espacio de memoria siempre que sea posible, acostúmbrate a filtrar los mensajes de comando sobrantes.</p>
+  </div>
+
+  <div class="pie">
+    <a class="prev" href="162.html">⬅️</a>
+    <div class="pagenum">163</div>
+    <a class="next" href="164.html">➡️</a>
+    <div class="index-link"><a href="a3.html">⮌ Índice</a></div>
+  </div>
+
+</div>
+
+
+</body></html>
