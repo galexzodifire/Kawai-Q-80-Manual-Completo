@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q-80EX y Standard MIDI Files - Q-80EX - Anexo - xiv</title>
+
+<link rel="stylesheet" href="estilos-anexo.css">
+</head>
+<body class="g16">
+<div class="page">
+<div class="nav-top"><a href="xiii.html">⬅️</a><a href="xv.html">➡️</a></div>
+<h1><span>Q-80EX y Standard MIDI Files</span></h1>
+<table class="tabla"><thead><tr><th></th><th>Cargar (LOAD)</th><th>Guardar (SAVE)</th></tr></thead><tbody>
+<tr><td>Formato de datos</td><td>0/1</td><td>1</td></tr>
+<tr><td>Extensión<sup class="ref"><a id="ref-7" href="notas-traduccion.html#nota-7" style="text-decoration:none;color:inherit">(7)</a></sup></td><td>.MID (*1)</td><td>.MID</td></tr>
+<tr><td>Pistas</td><td>32 (*2)</td><td>32 (*3)</td></tr>
+<tr><td>Time Base</td><td>18 ~ 575 (*4)</td><td>96</td></tr>
+<tr><td>Tempo</td><td>40 ~ 250 (*5)</td><td>40 ~ 250</td></tr>
+<tr><td>Beat</td><td>Sin limitación de tipo (*6)</td><td>1/4~16/4, 1/8~32/8, 1/16~64/16</td></tr>
+<tr><td>Text Event</td><td>No se carga</td><td>—</td></tr>
+<tr><td>Sequence Name</td><td>No se carga</td><td>—</td></tr>
+<tr><td>Tamaño del archivo</td><td>Máximo 240 Kbytes con el formato «EXsong» (*7)</td><td>—</td></tr>
+</tbody></table>
+<p>*1: El Q-80EX no puede cargar datos de canciones con una extensión distinta de «.MID».<br>
+*2: El mensaje de tempo de los datos se reconocerá como TEMPO TRACK. Las pistas a partir de la n.º 33 no se pueden cargar.<br>
+*3: Los datos del TEMPO TRACK se guardarán mezclados con los datos de la pista 1.<br>
+*4: El Q-80EX no puede reproducir una canción si tiene una base de tiempo distinta de estos valores.<br>
+*5: Los tempos de 1~39 se cambiarán a «40», y los de 251 o más<sup class="ref"><a id="ref-8" href="notas-traduccion.html#nota-8" style="text-decoration:none;color:inherit">(8)</a></sup> pasarán a ser «250».<br>
+*6: Si una canción se graba con un tipo de BEAT distinto de estos, es posible que el Q-80EX no muestre el valor exacto del tipo de BEAT durante la reproducción.<br>
+*7: Si la canción contiene mensajes SYSTEM EXCLUSIVE, se pueden reproducir en el Q-80EX hasta 10 Mbytes de una vez (o 10 Mbytes en total por compás).<sup class="ref"><a id="ref-9" href="notas-traduccion.html#nota-9" style="text-decoration:none;color:inherit">(9)</a></sup></p>
+<div class="note"><span class="lbl">Nota:</span><div class="txt"><p>Los datos de canción grabados con el formato Q-80EX/Standard MIDI Files se almacenarán automáticamente con el Formato 1.</p>
+<p>El Q-80EX permite reproducir discos de datos de canciones (2DD) en formato Standard MIDI Files con los siguientes ordenadores.</p>
+<p class="c">IBM/IBM-PC/NEC<br>(formato MS-DOS / Son válidos tanto el de 8 sectores [640 Kbytes] como el de 9 sectores [720 Kbytes])</p>
+<p>Para reproducir datos de canciones grabados con un Macintosh, asegúrate de formatear con el Macintosh un disco con formato MS-DOS (tipo 2DD) antes de guardar las canciones.</p>
+<p>Al guardar una canción del Q-80EX con el formato Standard MIDI Files, se realizará la siguiente transformación:</p>
+<div class="trans"><span>*&nbsp;Ajuste de MIDI OUT</span><span>→</span><span>todas las pistas «1»</span>
+<span>*&nbsp;TRACK ON/OFF</span><span>→</span><span>(pistas con datos): todas «ON»<br>(pistas sin datos): todas «OFF»</span>
+<span>*&nbsp;REPEAT TRACK</span><span>→</span><span>todas las pistas «OFF»</span>
+<span>*&nbsp;Motivos (MOTIF)</span><span>→</span><span>(motivos insertados en pistas): se ejecutará la función de abrir motivo (OPEN MOTIF)<br>(100 motivos del área de motivos): se borran todos</span></div>
+</div></div>
+<div class="pagenum">xiv</div>
+
+</div>
+
+<div class="nav-bottom">
+  <a href="xiii.html">⬅️</a>
+  <span style="font-size:.714em"><a style="color:#000;text-decoration:none" href="i.html">⮌ Índice del anexo</a> &nbsp;|&nbsp; <a style="color:#000;text-decoration:none" href="../a3.html">⮌ Índice general</a></span>
+  <a href="xv.html">➡️</a>
+</div>
+
+
+</body>
+</html>

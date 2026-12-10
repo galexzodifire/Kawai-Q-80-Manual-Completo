@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Capacidad de memoria - Anexo Q-80EX</title>
+
+
+<link rel="stylesheet" href="estilos-anexo.css">
+</head>
+<body class="g4">
+
+<div class="page">
+
+  <div class="nav-top">
+    <a href="ii.html">⬅️</a>
+    <a href="iv.html">➡️</a>
+  </div>
+
+  <h1>1. Capacidad de memoria</h1>
+
+  <p>El Q-80EX puede contener <strong>hasta 52.000 notas</strong> en su memoria interna. Y puedes usar las 52.000 notas en una sola canción (SONG), por lo que se pueden crear canciones con una cantidad tan grande de notas y otros mensajes MIDI.<sup class="ref"><a id="ref-1" href="notas-traduccion.html#nota-1" style="text-decoration:none;color:inherit">(1)</a></sup></p>
+
+  <h2>Límites de almacenamiento de datos</h2>
+
+  <ul class="bullets">
+    <li>
+      <h3>Grabación en tiempo real</h3>
+      <div class="item"><span class="lbl">a.</span><span class="txt">Al grabar en tiempo real, el área disponible para una grabación es la mitad del área vacía de la canción. (El área disponible será menor si la canción contiene datos distintos de mensajes de nota, como EXCLUSIVE.)</span></div>
+      <div class="item"><span class="lbl">b.</span><span class="txt">Puedes grabar en una pista (TRACK) con una polifonía de 32 notas. Pero al grabar en tiempo real mientras se reproduce la pista (Overdub), la polifonía se reduce a 16 notas.</span></div>
+    </li>
+    <li>
+      <h3>Grabación paso a paso</h3>
+      <div class="item"><span class="lbl">a.</span><span class="txt">Al grabar paso a paso, puedes grabar hasta 1.200 notas de una vez.</span></div>
+    </li>
+    <li>
+      <h3>Punch In/Out</h3>
+      <div class="item"><span class="lbl">a.</span><span class="txt">Al grabar con Punch In/Out, el área disponible para una grabación es la mitad del área vacía de la canción (el total del área de Punch In/Out).</span></div>
+    </li>
+    <li>
+      <h3>Mensajes SYSTEM EXCLUSIVE</h3>
+      <p>Al grabar mensajes SYSTEM EXCLUSIVE en las pistas mediante grabación en tiempo real, se pueden grabar hasta 10 Mbytes de una vez (o 10 Mbytes en total por compás).<sup class="ref"><a id="ref-2" href="notas-traduccion.html#nota-2" style="text-decoration:none;color:inherit">(2)</a></sup><br>
+      Para transmitir o recibir más de 10 Mbytes, utiliza la operación DATA DUMP.</p>
+    </li>
+  </ul>
+
+  <h2>Comprobación del área de memoria disponible</h2>
+
+  <p>Si quieres confirmar cuántos datos podrá grabar el Q-80, sigue este procedimiento.</p>
+
+  <div style="display:flex; align-items:flex-start; gap:20px;">
+    <div style="flex:1; min-width:0;">
+      <div class="step">
+        <span class="n">(1)</span>
+        <span class="txt">Pulsa simultáneamente el botón <strong>CURSOR</strong> y el botón <strong>STEP BACK</strong>.</span>
+      </div>
+   <div class="img-frame">
+        <img class="cursors" src="imagenes/cursors.svg" alt="cursors.svg" style="zoom:.85;">
+      </div>
+    </div>
+    <div class="img-frame" style="flex:none; margin:0; box-shadow:none !important; filter:none !important; border:none !important; background:none !important;">
+      <img class="memory" src="imagenes/memory.svg" alt="memory.svg" style="zoom:.85; box-shadow:none !important; filter:none !important; border:none !important; background:none !important;">
+    </div>
+  </div>
+
+
+
+  <p>El LCD muestra el área de memoria disponible como se ve en la imagen, convirtiendo 64 notas en una unidad de memoria «1» (máx. 52.000 notas = «0856»).<sup class="ref"><a id="ref-3" href="notas-traduccion.html#nota-3" style="text-decoration:none;color:inherit">(3)</a></sup></p>
+
+
+
+<div class="pagenum">iii</div>
+
+</div>
+
+<div class="nav-bottom">
+  <a href="ii.html">⬅️</a>
+  <span style="font-size:.714em"><a style="color:#000;text-decoration:none" href="i.html">⮌ Índice del anexo</a> &nbsp;|&nbsp; <a style="color:#000;text-decoration:none" href="../a3.html">⮌ Índice general</a></span>
+  <a href="iv.html">➡️</a>
+</div>
+
+
+
+
+</body>
+</html>

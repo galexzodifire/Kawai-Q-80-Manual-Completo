@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 700 735"
+   width="700"
+   height="735"
+   font-family="Arial, Helvetica, sans-serif"
+   font-size="16.5"
+   font-weight="bold"
+   fill="#000"
+   version="1.1"
+   id="svg21"
+   sodipodi:docname="25.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <sodipodi:namedview
+     id="namedview21"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.1278912"
+     inkscape:cx="273.5193"
+     inkscape:cy="388.77865"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg21" />
+  <metadata
+     id="metadata1">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowMTc4YWQ1Yy0zYTY5LTQ5YTUtYmMyYS0xMjFmNWFmYTRkMjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIum6XpQR/6BsfpUIFNj0jwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NzYzMjVmZC0wYmI3LTQyMjktYmJlNC01YWRiYjhkOWM0YzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowztN18JWUACTHzOUb0t5RQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtpbnhlLM75EhmIa1ZA9a1CqsIBzCO63dfR4469HFrbCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPu2y4EgZfVFiNLCTbAd/YEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPWMZXFF5xQo54Bsg1pZ11vl4D1G3ZrVBqbjiyTxLFHRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjAxNzhhZDVjLTNhNjktNDlhNS1iYzJhLTEyMWY1YWZhNGQyMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyYTk3Y2FhLTljYzktNGE5OC04MTRjLWJhMGJlM2ZjOTNlM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC2lueGUszvkSGYhrVkD1rUKqwgHMI7rd19Hjjr0cWtsKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPEpeUALPVZVNmaBf+rCencEeMxO3FtWB4Q7VjuxPEGaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggy3K02umZGzRMMWL4WYAniIqif4M6DmIKv91lFavNfO10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGCl4R3wbbJX+jMi/zp9gLzBM/Cl4K9HgpvGVXykCkBfmmjUeiI1odU38W/95wJ7I3fSs4TjD9deNJCWWj3MvaU=</c2pa:manifest>
+  </metadata>
+  <defs
+     id="defs12">
+    <marker
+       style="overflow:visible"
+       id="marker57"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path57" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker56"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path56" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker54"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path54" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <style
+       id="style1">
+      .d { stroke:#000; stroke-width:1.4; stroke-dasharray:2 2.6; fill:none; }
+      .b { stroke:#000; stroke-width:3.5; fill:#fff; }
+    </style>
+    <!-- Contenido común de un cuadro SONG -->
+    <g
+       id="songBody">
+      <rect
+         class="b"
+         x="4"
+         y="44"
+         width="423"
+         height="155"
+         id="rect1" />
+      <text
+         x="157"
+         y="69"
+         id="text1">TRACK 01</text>
+      <text
+         x="320"
+         y="69"
+         id="text2">MOTIF 00</text>
+      <text
+         x="157"
+         y="149"
+         id="text3">TRACK 32</text>
+      <text
+         x="87"
+         y="183"
+         id="text4">TEMPO</text>
+      <text
+         x="190"
+         y="183"
+         id="text5">TRACK</text>
+      <text
+         x="320"
+         y="183"
+         id="text6">MOTIF 99</text>
+      <line
+         class="d"
+         x1="98"
+         y1="65"
+         x2="154"
+         y2="65"
+         id="line6" />
+      <line
+         class="d"
+         x1="98"
+         y1="65"
+         x2="158"
+         y2="140"
+         id="line7" />
+      <line
+         class="d"
+         x1="199"
+         y1="75"
+         x2="199"
+         y2="134"
+         id="line8" />
+      <line
+         class="d"
+         x1="366"
+         y1="75"
+         x2="366"
+         y2="168"
+         id="line9" />
+    </g>
+    <!-- Contenido común de un cuadro DATA -->
+    <g
+       id="dataBody">
+      <rect
+         class="b"
+         x="451"
+         y="44"
+         width="240"
+         height="155"
+         id="rect9" />
+      <text
+         x="600"
+         y="68"
+         id="text9">TRACK 01</text>
+      <text
+         x="600"
+         y="181"
+         id="text10">TRACK 16</text>
+      <line
+         class="d"
+         x1="540"
+         y1="65"
+         x2="597"
+         y2="65"
+         id="line10" />
+      <line
+         class="d"
+         x1="540"
+         y1="65"
+         x2="598"
+         y2="166"
+         id="line11" />
+      <line
+         class="d"
+         x1="650"
+         y1="75"
+         x2="650"
+         y2="166"
+         id="line12" />
+    </g>
+    <marker
+       style="overflow:visible"
+       id="marker56-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path56-1" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker57-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path57-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker56-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path56-4" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker57-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path57-3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-6-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8-8" />
+    </marker>
+  </defs>
+  <text
+     x="4"
+     y="19"
+     id="text12">MEMORIA INTERNA</text>
+  <!-- Fila 1 -->
+  <g
+     id="use12"
+     inkscape:label="song 01">
+    <rect
+       class="b"
+       x="4"
+       y="44"
+       width="423"
+       height="155"
+       id="rect38"
+       ry="16.402292" />
+    <text
+       x="157"
+       y="69"
+       id="text38">TRACK 01</text>
+    <text
+       x="320"
+       y="69"
+       id="text39">MOTIF 00</text>
+    <text
+       x="157"
+       y="149"
+       id="text40">TRACK 32</text>
+    <text
+       x="87"
+       y="183"
+       id="text41">TEMPO</text>
+    <text
+       x="190"
+       y="183"
+       id="text42">TRACK</text>
+    <text
+       x="320"
+       y="183"
+       id="text43">MOTIF 99</text>
+    <line
+       class="d"
+       x1="98"
+       y1="65"
+       x2="154"
+       y2="65"
+       id="line43"
+       style="marker-end:url(#marker57)" />
+    <line
+       class="d"
+       x1="97.938614"
+       y1="64.990883"
+       x2="154.45863"
+       y2="133.41653"
+       id="line44"
+       style="marker-end:url(#marker56)" />
+    <line
+       class="d"
+       x1="199"
+       y1="75"
+       x2="199"
+       y2="129.66345"
+       id="line45"
+       style="marker-end:url(#marker54)" />
+    <line
+       class="d"
+       x1="366"
+       y1="75"
+       x2="366"
+       y2="163.44009"
+       id="line46"
+       style="marker-end:url(#Triangle)" />
+  </g>
+  <text
+     x="7"
+     y="69"
+     id="text13">SONG 01</text>
+  <g
+     id="use13"
+     inkscape:label="data 01">
+    <rect
+       class="b"
+       x="451"
+       y="44"
+       width="240"
+       height="155"
+       id="rect35"
+       ry="13.00876" />
+    <text
+       x="600"
+       y="68"
+       id="text35">TRACK 01</text>
+    <text
+       x="600"
+       y="181"
+       id="text36">TRACK 16</text>
+    <line
+       class="d"
+       x1="540"
+       y1="65"
+       x2="597"
+       y2="65"
+       id="line36"
+       style="marker-end:url(#Triangle)" />
+    <line
+       class="d"
+       x1="540"
+       y1="65"
+       x2="598"
+       y2="166"
+       id="line37"
+       style="marker-end:url(#Triangle)" />
+    <line
+       class="d"
+       x1="650"
+       y1="75"
+       x2="650"
+       y2="161.54161"
+       id="line38"
+       style="marker-end:url(#Triangle)" />
+  </g>
+  <text
+     x="458"
+     y="68"
+     id="text14">DATA 01</text>
+  <!-- Fila 2 -->
+  <g
+     transform="translate(0,215)"
+     id="g16">
+    <g
+       id="use14"
+       inkscape:label="song 02">
+      <rect
+         class="b"
+         x="4"
+         y="44"
+         width="423"
+         height="155"
+         id="rect46"
+         ry="13.299155" />
+      <text
+         x="157"
+         y="69"
+         id="text46">TRACK 01</text>
+      <text
+         x="320"
+         y="69"
+         id="text47">MOTIF 00</text>
+      <text
+         x="157"
+         y="149"
+         id="text48">TRACK 32</text>
+      <text
+         x="87"
+         y="183"
+         id="text49">TEMPO</text>
+      <text
+         x="190"
+         y="183"
+         id="text50">TRACK</text>
+      <text
+         x="320"
+         y="183"
+         id="text51">MOTIF 99</text>
+      <line
+         class="d"
+         x1="96.382988"
+         y1="279.89264"
+         x2="152.38298"
+         y2="279.89264"
+         id="line43-7"
+         style="fill:none;stroke:#000000;stroke-width:1.4;stroke-dasharray:2, 2.6;marker-end:url(#marker57-1)"
+         transform="translate(0,-215)" />
+      <line
+         class="d"
+         x1="96.321602"
+         y1="279.88351"
+         x2="152.84161"
+         y2="348.30917"
+         id="line44-6"
+         style="fill:none;stroke:#000000;stroke-width:1.29787;stroke-dasharray:1.85411, 2.41034;marker-end:url(#marker56-7)"
+         transform="translate(0,-215)" />
+      <line
+         class="d"
+         x1="199"
+         y1="75"
+         x2="199"
+         y2="129.95255"
+         id="line53"
+         style="marker-end:url(#Triangle)" />
+      <line
+         class="d"
+         x1="366"
+         y1="75"
+         x2="366"
+         y2="164.13174"
+         id="line54"
+         style="marker-end:url(#Triangle)" />
+    </g>
+    <text
+       x="7"
+       y="69"
+       id="text15">SONG 02</text>
+    <g
+       id="use15"
+       inkscape:label="data 02">
+      <rect
+         class="b"
+         x="451"
+         y="44"
+         width="240"
+         height="155"
+         id="rect32"
+         ry="14.105885" />
+      <text
+         x="600"
+         y="68"
+         id="text32">TRACK 01</text>
+      <text
+         x="600"
+         y="181"
+         id="text33">TRACK 16</text>
+      <line
+         class="d"
+         x1="527.09473"
+         y1="60.730995"
+         x2="592.34448"
+         y2="60.730995"
+         id="line36-7"
+         style="fill:none;stroke:#000000;stroke-width:1.54251;stroke-dasharray:2.2036, 2.86467;marker-end:url(#Triangle-6)" />
+      <line
+         class="d"
+         x1="527.09473"
+         y1="60.730995"
+         x2="593.4892"
+         y2="167.83812"
+         id="line37-6"
+         style="fill:none;stroke:#000000;stroke-width:1.54251;stroke-dasharray:2.2036, 2.86467;marker-end:url(#Triangle-6)" />
+      <line
+         class="d"
+         x1="650"
+         y1="75"
+         x2="650"
+         y2="159.75826"
+         id="line35"
+         style="marker-end:url(#Triangle)" />
+    </g>
+    <text
+       x="458"
+       y="68"
+       id="text16">DATA 02</text>
+  </g>
+  <!-- Fila 3 -->
+  <g
+     transform="translate(0,520)"
+     id="g18">
+    <g
+       id="use16"
+       inkscape:label="song 10">
+      <rect
+         class="b"
+         x="4"
+         y="44"
+         width="423"
+         height="155"
+         id="rect24"
+         ry="11.284708" />
+      <text
+         x="157"
+         y="69"
+         id="text24">TRACK 01</text>
+      <text
+         x="320"
+         y="69"
+         id="text25">MOTIF 00</text>
+      <text
+         x="157"
+         y="149"
+         id="text26">TRACK 32</text>
+      <text
+         x="87"
+         y="183"
+         id="text27">TEMPO</text>
+      <line
+         class="d"
+         x1="84.478287"
+         y1="64.561554"
+         x2="146.81992"
+         y2="64.561554"
+         id="line43-2"
+         style="fill:none;stroke:#000000;stroke-width:1.48705;stroke-dasharray:2.12435, 2.76166;marker-end:url(#marker57-2)" />
+      <line
+         class="d"
+         x1="84.40995"
+         y1="64.552338"
+         x2="147.33052"
+         y2="133.89845"
+         id="line44-1"
+         style="fill:none;stroke:#000000;stroke-width:1.37856;stroke-dasharray:1.9694, 2.56021;marker-end:url(#marker56-1)" />
+      <text
+         x="190"
+         y="183"
+         id="text28">TRACK</text>
+      <text
+         x="320"
+         y="183"
+         id="text29">MOTIF 99</text>
+      <line
+         class="d"
+         x1="199"
+         y1="75"
+         x2="199"
+         y2="129.95255"
+         id="line31"
+         style="marker-end:url(#Triangle)" />
+      <line
+         class="d"
+         x1="366"
+         y1="75"
+         x2="366"
+         y2="163.23907"
+         id="line32"
+         style="marker-end:url(#Triangle)" />
+    </g>
+    <text
+       x="7"
+       y="69"
+       id="text17">SONG 10</text>
+    <g
+       id="use17"
+       inkscape:label="data 10">
+      <rect
+         class="b"
+         x="451"
+         y="44"
+         width="240"
+         height="155"
+         id="rect21"
+         ry="12.538564" />
+      <text
+         x="600"
+         y="68"
+         id="text21">TRACK 01</text>
+      <text
+         x="600"
+         y="181"
+         id="text22">TRACK 16</text>
+      <line
+         class="d"
+         x1="527.91357"
+         y1="62.325172"
+         x2="593.16333"
+         y2="62.325172"
+         id="line36-7-2"
+         style="fill:none;stroke:#000000;stroke-width:1.54251;stroke-dasharray:2.2036, 2.86467;marker-end:url(#Triangle-6-1)" />
+      <line
+         class="d"
+         x1="527.28662"
+         y1="62.325172"
+         x2="593.68109"
+         y2="169.4323"
+         id="line37-6-7"
+         style="fill:none;stroke:#000000;stroke-width:1.54251;stroke-dasharray:2.2036, 2.86467;marker-end:url(#Triangle-6-1)" />
+      <line
+         class="d"
+         x1="650"
+         y1="75"
+         x2="650"
+         y2="162.13606"
+         id="line24"
+         style="marker-end:url(#Triangle)" />
+    </g>
+    <text
+       x="458"
+       y="68"
+       id="text18">DATA 10</text>
+  </g>
+  <!-- Líneas de continuación entre SONG/DATA 02 y 10 -->
+  <line
+     class="d"
+     x1="47"
+     y1="414"
+     x2="47"
+     y2="564"
+     id="line18" />
+  <line
+     class="d"
+     x1="202"
+     y1="414"
+     x2="202"
+     y2="564"
+     id="line19" />
+  <line
+     class="d"
+     x1="370"
+     y1="414"
+     x2="370"
+     y2="564"
+     id="line20" />
+  <line
+     class="d"
+     x1="582"
+     y1="414"
+     x2="582"
+     y2="564"
+     id="line21" />
+</svg>
