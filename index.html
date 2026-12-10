@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kawai Q-80 – Manual del usuario (incluye anexo Q-80EX)</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+  /* Solo para la portada. estilos.css no se toca.
+     Las medidas están en las unidades de la portada original (1941 px de ancho):
+     1 unidad = --u = 8,5 in / 1941. El lienzo sube 32 unidades para equilibrar
+     los márgenes de arriba y abajo en formato Letter. */
+  .page.tapa { display: block; padding: 0; position: relative; overflow: hidden; }
+  .tapa { --u: calc(8.5in / 1941); }
+
+  .tapa .lienzo { position: absolute; left: 0; top: calc(-32 * var(--u)); width: 8.5in; height: calc(2576 * var(--u)); }
+  .tapa .abs    { position: absolute; display: block; }
+
+  /* barra superior: filete largo + bloque grueso a la izquierda */
+  .tapa .barra-fina   { left: calc(154 * var(--u)); top: calc(168 * var(--u)); width: calc(1643 * var(--u)); height: calc(12.5 * var(--u)); background: #000; }
+  .tapa .barra-gruesa { left: calc(154 * var(--u)); top: calc(168 * var(--u)); width: calc(707 * var(--u));  height: calc(37 * var(--u));   background: #000; }
+
+  /* logos KAWAI y Q-80 (imagenes/logos_kawai_q80.svg) */
+  .tapa .logos { left: calc(140 * var(--u)); top: calc(235 * var(--u)); width: calc(740 * var(--u)); height: calc(620 * var(--u)); max-width: none; }
+
+  /* textos (SVG para poder fijar el ancho con textLength) */
+  .tapa .textos { left: 0; top: 0; width: 100%; height: 100%; }
+
+  /* marco con sombra punteada */
+  .tapa .sombra { left: calc(177 * var(--u)); top: calc(1121 * var(--u)); width: calc(1610 * var(--u)); height: calc(893 * var(--u));
+    background:
+      radial-gradient(circle at 25% 25%, #000 0 18%, transparent 21%),
+      radial-gradient(circle at 75% 75%, #000 0 18%, transparent 21%);
+    background-size: calc(5.9 * var(--u)) calc(5.9 * var(--u)); }
+  .tapa .cuadro { left: calc(150 * var(--u)); top: calc(1090 * var(--u)); width: calc(1609 * var(--u)); height: calc(894 * var(--u));
+    box-sizing: border-box; border: calc(6 * var(--u)) solid #000; background: #fff; }
+
+  /* dibujo del secuenciador dentro del marco */
+  .tapa .dibujo { left: calc(190 * var(--u)); top: calc(1130 * var(--u)); width: calc(1530 * var(--u)); height: calc(810 * var(--u)); object-fit: contain; max-width: none; }
+
+  /* barra inferior */
+  .tapa .barra-inf { left: calc(146 * var(--u)); top: calc(2389 * var(--u)); width: calc(1643 * var(--u)); height: calc(18 * var(--u)); background: #000; }
+
+  /* flecha a la página siguiente */
+  .tapa .sig { position: absolute; right: 0.35in; bottom: 0.2in; font-size: 0.3in; line-height: 1; }
+  @media print { .tapa .sig { visibility: hidden; } }
+</style>
+</head>
+<body>
+
+<div class="page tapa">
+  <div class="lienzo">
+
+    <div class="abs barra-fina"></div>
+    <div class="abs barra-gruesa"></div>
+
+    <img class="abs logos" src="imagenes/logos_kawai_q80.svg" alt="KAWAI Q-80 Digital MIDI Sequencer">
+
+    <svg class="abs textos" viewBox="0 0 1941 2576" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manual del usuario">
+      <g fill="#000" font-family="'Century Gothic','ITC Avant Garde Gothic','TeX Gyre Adventor','URW Gothic','Avant Garde',Arial,sans-serif">
+        <text x="157" y="922"  font-size="35"  textLength="610"  lengthAdjust="spacingAndGlyphs">Incluye el manual anexo del Q-80EX</text>
+        <text x="157" y="1051" font-size="103" textLength="1060" lengthAdjust="spacingAndGlyphs">MANUAL DEL USUARIO</text>
+      </g>
+      <g fill="#000" font-family="'Times New Roman',Times,'Liberation Serif',serif" font-size="34.5">
+        <text x="434" y="2308" textLength="1073" lengthAdjust="spacingAndGlyphs">ESCRITO POR DAN WALKER • PREPARADO POR ALEXANDER PUBLISHING</text>
+        <text x="560" y="2343" textLength="821"  lengthAdjust="spacingAndGlyphs">PUBLICADO POR KAWAI AMERICA CORPORATION ©1989</text>
+        <text x="400" y="2378" textLength="1165" lengthAdjust="spacingAndGlyphs">TRADUCCIÓN AL CASTELLANO Y ADAPTACIÓN GRÁFICA: GALEX ZODIFIRE.</text>
+      </g>
+    </svg>
+
+    <div class="abs sombra"></div>
+    <div class="abs cuadro"></div>
+    <img class="abs dibujo" src="imagenes/q80 portada.svg" alt="Kawai Q-80EX">
+
+    <div class="abs barra-inf"></div>
+  </div>
+
+  <a class="sig" href="a01.html" title="Siguiente">➡️</a>
+</div>
+
+</body>
+</html>

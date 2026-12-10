@@ -1,0 +1,33 @@
+/* panel.css - solo para las páginas 18 a 23 (enlazado únicamente en ellas) */
+body.panel .marco { line-height: 1.35; }
+
+body.panel .marco .item {
+  position: relative;
+  padding-left: 0.75in;
+  margin-bottom: 0.16in;
+}
+body.panel .marco .item:not(:has(br)) { margin-bottom: 0.06in; }
+
+body.panel .circle-number {
+  position: absolute;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75em;
+  height: 1.75em;
+  box-sizing: border-box;
+  border: 1.5px solid #000;
+  border-radius: 50%;
+  font-family: var(--fuente-titulos);
+  font-size: 10pt;
+  font-weight: bold;
+  line-height: 1;
+}
+body.panel .circle-number + .circle-number { left: 2.05em; }
+
+/* solo el título (primer <strong>) va en su línea; los demás siguen en el texto */
+body.panel .marco .item > strong:first-of-type { display: block; margin-bottom: 0.08in; }
+body.panel .marco .item > strong:first-of-type + br { display: none; }
+
+body.panel .marco .item em { display: block; margin-left: -0.75in; }

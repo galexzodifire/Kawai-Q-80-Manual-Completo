@@ -1,0 +1,356 @@
+/* estilos.css - hoja Letter (8,5 x 11 in) para todo el manual.
+   La propia página web ES la hoja: lo que se ve en pantalla es lo que sale en el PDF.
+   Las páginas NO deben llevar <style> propio (solo este archivo).
+
+   Para cambiar el aspecto de todo el manual basta con tocar las variables de abajo. */
+
+:root {
+  --fuente: "Times New Roman", Times, serif;          /* texto del original */
+  --fuente-titulos: Arial, Helvetica, sans-serif;     /* títulos del original */
+  --tam: 11pt;                                        /* tamaño del texto */
+  --interlineado: 1.25;
+}
+
+@page { size: Letter; margin: 0; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: var(--fuente);
+  font-size: var(--tam);
+  line-height: var(--interlineado);
+  color: #000;
+  background: #fff;
+}
+
+/* Solo decoración de pantalla: fondo gris y sombra alrededor de la hoja */
+@media screen {
+  body { background: #d9d9d9; padding: 20px 0; }
+  .page { box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+}
+
+/* ---------- La hoja: 8,5 x 11 in ---------- */
+.page {
+  width: 8.5in;
+  height: 10.99in;                 /* 0,01 in menos para evitar una hoja en blanco al exportar */
+  margin: 0 auto;
+  padding: 0 0.655in;              /* el marco queda de 7,19 in de ancho, como en el original */
+  box-sizing: border-box;
+  background: #fff;
+  display: grid;
+  grid-template-rows: 0.65in 9.5in 1fr;   /* flechas | marco | pie */
+}
+
+/* Flechas de arriba (fuera del marco) */
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+a { text-decoration: none; color: inherit; }
+
+/* Marco negro del original, con el contenido dentro */
+.marco {
+  border: 2px solid #000;
+  box-sizing: border-box;
+  padding: 0.40in 0.40in;
+  display: flex;
+  flex-direction: column;
+}
+.marco .item {
+  margin-bottom: 0.08in; /* Ajusta este valor para darle más o menos separación a las líneas */
+}
+/* Pie: flechas a los lados, número de página en medio, índice debajo */
+.pie {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-content: start;
+  align-items: center;
+  padding-top: 0.08in;
+}
+.pie .prev { justify-self: start; }
+.pie .next { justify-self: end; }
+.pagenum { text-align: center; font-size: 12pt; }
+.index-link { grid-column: 1 / -1; text-align: center; font-size: 10pt; margin-top: 0.04in; }
+
+/* ---------- Contenido ---------- */
+h1 { font-family: var(--fuente-titulos); font-size: 20pt; margin: 0.1in 0 0; padding-bottom: 0.04in; }
+hr { border: 0; border-top: 2px solid #000; margin: 0 0 0.12in; }
+.subhead { font-family: var(--fuente-titulos); font-weight: bold; font-size: 11.5pt; margin: 0.16in 0 0.05in; }
+.subhead strong { font-weight: inherit; }
+p { margin: 0.09in 0; }
+.note { font-style: italic; }
+
+.step { display: flex; margin: 0.09in 0; }
+.step .n { flex: 0 0 2.4em; font-weight: bold; }
+.step .t { flex: 1; }
+
+ul.bullets { margin: 0.07in 0 0.1in 2.2em; padding: 0; }
+ul.bullets li { margin: 0.025in 0; }
+
+.legend-center { display: table; margin: 0.08in auto; text-align: left; }
+.legend-center .ind { padding-left: 1.6em; }
+
+/* Nota al pie, al fondo del marco (acepta .footnotes y .footnote) */
+sup.fn a { font-weight: bold; }
+sup.fn, sup.ref { font-size: 0.75em; line-height: 0; }
+
+.footnotes, .footnote {
+  margin-top: auto;                 /* al fondo del marco */
+  border-top: 1px solid #000;
+  padding-top: 0.06in;
+  font-size: 0.85em;
+  line-height: 1.3;
+}
+.footnotes p, .footnote p { margin: 0.03in 0; }
+
+/* Separación mínima con el texto cuando la página está llena */
+.marco > :has(+ .footnotes),
+.marco > :has(+ .footnote) { margin-bottom: 0.15in; }
+
+/* ---------- Imágenes (sin sombras) ---------- */
+.page img { max-width: 100%; height: auto; }
+/* Modifica el tamaño máximo de las imágenes dentro de su marco para que no crezcan de más */
+.img-frame {
+  background: #fff;
+  padding: 0px;          /* Reducimos un poco el padding interno del marco de la imagen */
+  border-radius: 4px; 
+  margin: 0.08in auto;   /* Margen superior/inferior más compacto */
+  text-align: center;    
+  display: block;
+  width: fit-content;    
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.img-frame img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;       
+  max-height: auto;     /* ¡Clave! Limitamos la altura máxima del dibujo a 3.2 pulgadas para que siempre quepa */
+  height: auto;          
+}
+
+/* ---------- Páginas con tablas MIDI (Apéndice A, pág. 198 y similares) ----------
+   AMCI añade la clase "tabla-midi" al marco cuando la página contiene <table class="midi">.
+   Letra pequeña, como en el original, para que las tablas quepan en una hoja Letter.
+   Para ajustar: cambiar --tam-midi. Más grande = más legible, pero puede dejar de caber. */
+.marco.tabla-midi { --tam-midi: 7.5px; }
+.tabla-midi h1 { font-size: 16pt; margin: 0.04in 0 0; padding-bottom: 0.02in; }
+.tabla-midi hr { margin: 0 0 0.05in; }
+.tabla-midi h2.sec { font-family: var(--fuente-titulos); font-size: 9pt; line-height: 1.1; margin: 0.08in 0 0.02in; }
+.tabla-midi table.midi { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: var(--tam-midi); line-height: 1.15; margin: 0.02in 0 0.05in; }
+.tabla-midi table.midi col:nth-child(1),
+.tabla-midi table.midi col:nth-child(2),
+.tabla-midi table.midi col:nth-child(3) { width: 14% !important; }
+.tabla-midi table.midi col:nth-child(4) { width: 18% !important; }
+.tabla-midi table.midi col:nth-child(5) { width: 40% !important; }
+.tabla-midi table.midi th { font-weight: normal; text-align: left; padding: 0.6px 3px; }
+.tabla-midi table.midi td { vertical-align: top; padding: 0.6px 3px; }
+.tabla-midi table.midi th.c, .tabla-midi table.midi td.c { text-align: center; }
+.tabla-midi .m { font-family: Consolas, "Courier New", monospace; letter-spacing: 1px; white-space: nowrap; font-size: var(--tam-midi); }
+.tabla-midi .footnote { font-size: 8.5pt; line-height: 1.25; }
+
+/* ---------- Páginas con tabla de implementación MIDI (Apéndice B, pág. 199) ----------
+   AMCI añade la clase "tabla-chart" al marco cuando la página contiene <table class="chart">.
+   Las alturas de fila vienen en línea (min-height) desde el HTML antiguo y no caben en la hoja;
+   aquí se sustituyen por múltiplos de --ln (altura de una línea de la tabla).
+   Para ajustar: cambiar --ln. Más grande = más aire, pero puede dejar de caber. */
+.marco.tabla-chart { --ln: 17px; }
+.tabla-chart h1 { font-size: 16pt; margin: 0.04in 0 0; padding-bottom: 0.02in; }
+.tabla-chart hr { margin: 0 0 0.05in; }
+.tabla-chart table.chart { border-collapse: collapse; width: 100%; font-family: var(--fuente-titulos); font-size: 9pt; border: 2px solid #000; }
+.tabla-chart table.chart th { border: 1px solid #000; padding: 6px 6px; text-align: center; font-weight: 600; }
+.tabla-chart table.chart td { border: 1px solid #000; padding: 0; vertical-align: top; }
+.tabla-chart .fl { display: flex; align-items: stretch; min-height: 0 !important; }
+.tabla-chart .gl { flex: 0 0 44%; display: flex; align-items: center; padding: 0 8px; line-height: 1.25; }
+.tabla-chart .sl { flex: 1; }
+.tabla-chart .ln { height: var(--ln); line-height: var(--ln); white-space: nowrap; }
+.tabla-chart .tc { padding: 0 0 0 14px !important; }
+.tabla-chart .rm { padding: 4px 8px !important; line-height: 1.25; }
+/* filas altas del original: Control Change (8.ª), Prog Change (9.ª) y Notas (14.ª) */
+.tabla-chart table.chart tr:nth-child(8)  .fl { min-height: calc(var(--ln) * 6) !important; }
+.tabla-chart table.chart tr:nth-child(9)  .fl { min-height: calc(var(--ln) * 3) !important; }
+.tabla-chart table.chart tr:nth-child(14) .fl { min-height: calc(var(--ln) * 4) !important; }
+.tabla-chart .legend2 { display: flex; justify-content: space-between; margin-top: 0.06in; font-size: 9pt; line-height: 1.3; }
+.tabla-chart .footnote { font-size: 8.5pt; line-height: 1.25; }
+
+/* ---------- Páginas de índice (a3 a a9) ---------- */
+.marco.indice {
+  padding: 0.35in 0.75in;
+}
+
+.indice > :first-child {
+  margin-top: 0;
+}
+
+.indice .aviso-anexo {
+  
+  line-height: 1.25;
+  margin: 0 0 0.25in;
+}
+
+.indice h1 {
+  font-family: var(--fuente-titulos);
+  font-size: 21pt;
+  font-weight: bold;
+  text-align: center;
+  border-top: 6px solid #000;
+  border-bottom: 1.5px solid #000;
+  padding: 0.08in 0;
+  margin: 0.35in 0 0.22in;
+}
+
+.indice .toc-sec,
+.indice .toc-sub {
+  display: flex;
+  align-items: baseline;
+  font-family: var(--fuente-titulos);
+  font-weight: bold;
+  font-size: 11pt;
+  line-height: 1.3;
+  margin-top: 0.14in;
+}
+
+.indice .toc-sec:first-child,
+.indice .toc-sub:first-child {
+  margin-top: 0.15in;
+}
+
+.indice ul {
+  list-style: none;
+  margin: 0.02in 0 0;
+  padding-left: 0.35in;
+}
+
+
+.indice li {
+  display: flex;
+  align-items: baseline;
+  margin: 0.015in 0;
+  font-family: var(--fuente);
+  font-size: 10.5pt;
+  line-height: 1.24;
+}
+
+
+
+.indice .dots {
+  flex: 1;
+  border-bottom: 2px dotted #000;
+  margin: 0 0.06in;
+  position: relative;
+  top: -2px;
+}
+
+.indice a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.indice .aviso-anexo a {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+.indice .num {
+  font-family: var(--fuente);
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.indice .toc-sec .num,
+.indice .toc-sub .num {
+  font-family: var(--fuente-titulos);
+  font-weight: bold;
+}
+
+@media print {
+  .nav-top,
+  .pie .prev,
+  .pie .next,
+  .pie .index-link {
+    visibility: hidden;
+  }
+}
+
+/* ---------- Ancho general de texto: 490 px, centrado ----------
+   Afecta a títulos, subtítulos y textos de las páginas normales.
+   No toca las páginas de tablas MIDI, de tabla chart ni los índices.
+   Para cambiar el ancho, basta con modificar --ancho-texto. */
+:root { --ancho-texto: 490px; }
+
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) :is(h1, h2, hr, .subhead, .section-title, .zoom-link, p, .step, .item, ul.bullets, ol, .note) {
+  width: var(--ancho-texto);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* Las viñetas llevaban su sangría como margen; ahora va como relleno interno */
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) ul.bullets,
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) ol {
+  padding-left: 2.2em;
+}
+
+/* ---------- Leyendas bajo las imagenes (1) 2) 3) ...) ----------
+   Cualquier leyenda (.legend, .legend-grid, .legend-list, .sublist) se alinea con la columna de texto
+   de --ancho-texto y queda sangrada --sangria-leyenda hacia dentro, como submenu del texto.
+   Sus lineas (.item o div) NO heredan el ancho de la regla general.
+   Si una leyenda nueva usa otro nombre de clase, anadelo a las dos listas :is(...) de abajo. */
+:root { --sangria-leyenda: 30px; }
+
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) :is(.legend, .legend-grid, .legend-list, .sublist) {
+  margin-left: calc((100% - var(--ancho-texto)) / 2 + var(--sangria-leyenda));
+  margin-right: 0;
+}
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) .legend-list {
+  margin-top: 0.08in;
+  margin-bottom: 0.08in;
+}
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) :is(.legend, .legend-grid, .legend-list, .sublist) :is(.item, p) {
+  width: auto;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ---------- Titulos sueltos (<strong><u>...</u></strong> sin <p>) ----------
+   Un <strong>, <u> o <div> sin clase que cuelga directamente del marco no entraba en la regla
+   de 490 px, y el titulo se salia de la columna. Ahora queda alineado como el resto del texto. */
+.marco:not(.tabla-midi):not(.tabla-chart):not(.indice) > :is(strong, b, u, span, div:not([class])) {
+  width: var(--ancho-texto);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* ---------- Enlaces flotantes (anterior / índice / siguiente) ----------
+   En pantalla, los enlaces de la parte superior (.nav-top) y el enlace al índice (.pie .index-link)
+   quedan flotando arriba, fijos, y los de abajo (.pie .prev y .pie .next) desaparecen.
+   No ocupan sitio en la hoja y no se imprimen (la regla @media print de arriba ya los oculta).
+   No hace falta tocar ninguna página: usan el mismo HTML de siempre. */
+.marco { grid-row: 2; }
+.pie   { grid-row: 3; }
+
+@media screen {
+  .nav-top {
+    position: fixed; top: 10px; left: 50%; transform: translateX(-50%); z-index: 10;
+    width: min(8.5in, 100vw); box-sizing: border-box; padding: 0 0.655in;
+    pointer-events: none;
+  }
+  .pie .index-link {
+    position: fixed; top: 10px; left: 50%; transform: translateX(-50%); z-index: 10; margin: 0;
+  }
+  .nav-top a, .pie .index-link a {
+    pointer-events: auto; display: inline-block; text-decoration: none; color: #000;
+    padding: 4px 10px; line-height: 1; background: rgba(255,255,255,0.92);
+    border-radius: 18px; box-shadow: 0 1px 5px rgba(0,0,0,0.3);
+  }
+  .nav-top a { font-size: 1.3em; }
+  .pie .prev, .pie .next { display: none; }
+  .pagenum { grid-column: 2; }
+}
